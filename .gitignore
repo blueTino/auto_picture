@@ -1,0 +1,15 @@
+.venv/
+.venv-release/
+*.zip
+__pycache__/
+cache/
+logs/
+outputs/
+build/
+dist/
+settings.json
+qa/
+downloads/
+tools/*.exe
+examples/cache/
+test_lecture_01/
